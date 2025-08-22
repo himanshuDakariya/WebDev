@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Offside&display=swap');
+        </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/a801662b92.js" crossorigin="anonymous"></script>
+    <script>
+        function color(){
+        document.getElementById("sidebar").style.width="17vw";
+        document.getElementById("sidelist").style.width="auto";
+        document.getElementById("cross").style.display="flex";
+        document.getElementById("icons").style.display="flex";}
+
+
+        function closenav(){
+        document.getElementById("sidebar").style.width="0";
+        document.getElementById("sidelist").style.width="0";
+        document.getElementById("cross").style.display="none";
+        document.getElementById("icons").style.display="none";}
+
+        
+        
+        
+    </script>
+   
+    
+    <link rel="stylesheet" href="styels.css">
+    <title>navbar</title>
+
+</head>
+<body>
+    
+<header>
+    <div id="navbar">
+        <ul id="list1">
+            <li><a href="#" id="ml">Home<a/></li>
+            <li><a href="#" id="ml">About<a/></li>
+            <li><a href="#" id="ml">Gallery<a/></li>
+            <li><a href="#" id="ml">Helpline<a/></li>
+        </ul>
+            <a href="#" id="button" >Login</a>
+            <div id="bar">
+                <i class="fa-solid fa-bars" id="nav" style="color:rgb(185, 174, 174)" onclick="color()"></i>
+            </div>
+
+    </div>
+
+
+</header>
+
+
+
+<div id="sidebar">
+    <div id="cross">
+        <i class="fa-solid fa-xmark fa-lg" style="padding-bottom: 650px;color:papayawhip;" onclick="closenav()"></i>
+    </div>
+    <div id="icons" ><i class="fa-brands fa-instagram fa-l" "></i><p>|</p>
+    <i class="fa-brands fa-youtube fa-l"></i>
+    <p>|</p>
+    <i class="fa-brands fa-whatsapp fa-l"></i>
+    </div>
+    
+
+    
+
+    <ul id="sidelist">
+        <li><a href="#" id="sl">Services</a></li>
+        <li><a href="#" id="sl">Address</a></li>
+        <li><a href="#" id="sl">Contact Us</a></li>
+        
+    </ul>
+</div>
+
+
+<div id="txt">
+    
+    <div id="exp">
+    
+        <div id="vid">
+            <video src="My Video.mp4" width="1300" height="428"  type="mp4" autoplay loop muted></video>
+        </div>
+        <div id="exp"><p>Experience.<br>The.<br>Future.</p></div>
+        
+        
+
+    </div>
+    
+    
+    
+
+    
+
+
+</div>
+<div id="stxt">
+    Hello, everyone! I'm Himanshu Dakariya, the creator of this website. I've put in a lot of effort to bring this project to life. Your support means the world to me. Thank you for taking the time to visit and explore my work.
+</div>
+
+<div id="last">
+    <div id="ltxt">
+        <p>Think Globally – Act Locally</p>
+   
+
+    </div>
+    
+</div>
+
+
+
+
+
+</html>
